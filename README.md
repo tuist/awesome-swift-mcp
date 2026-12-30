@@ -13,6 +13,7 @@ We have established this repository to serve as a comprehensive directory for re
 - [iMCP](https://github.com/loopwork-ai/iMCP): A macOS app that provides an MCP server to your Messages, Contacts, and more
 - [cameroncooke/XcodeBuildMCP](https://github.com/cameroncooke/XcodeBuildMCP): A Model Context Protocol (MCP) server that provides Xcode-related tools for integration with AI assistants and other MCP clients.
 -  [artemnovichkov/shortcuts-mcp-server](https://github.com/artemnovichkov/shortcuts-mcp-server): A server that provides access to Apple Shortcuts functionality. This server allows AI assistants to list, view, and run your shortcuts through the MCP interface.
+- [Averyy/apple-dev-docs](https://github.com/Averyy/apple-dev-docs): Search and read Apple's developer documentation (SwiftUI, UIKit, AppKit and 400+ frameworks), the Human Interface Guidelines and the Swift book. Hosted at `https://xdocs.dev/mcp`, no account needed, refreshed twice a week.
   
 ## SDKs
 - [modelcontextprotocol/swift-sdk](https://github.com/modelcontextprotocol/swift-sdk): The official Swift SDK for Model Context Protocol servers and clients.
